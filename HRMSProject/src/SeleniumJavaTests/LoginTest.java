@@ -8,6 +8,7 @@ public class LoginTest {
 
         void loginTest() {
         	
+       // Java Project 	
        // Open the firefox Browser
         	
        WebDriver driver=new FirefoxDriver();
